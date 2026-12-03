@@ -26,15 +26,5 @@ Open `lilies.html` directly in a modern browser such as Microsoft Edge or Google
 
 For local development, you can also open the repository folder in Visual Studio Code and use the Live Server extension.
 
-## Original project and attribution
-
-The original implementation was created by **divyashrma18**.
-
-- Original repository: https://github.com/divyashrma18/lily
-- Original source file: https://github.com/divyashrma18/lily/blob/main/lilies.html
-
-The source file is included in this repository with permission from the original author.
-
-## Maintainer
 
 GitHub: [@kmdxl](https://github.com/kmdxl)
