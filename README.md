@@ -1,16 +1,17 @@
 # Lily Scene
 
-A small interactive 3D lily-flower visual, presented as a web graphics showcase.
+An interactive 3D lily-flower visual built with HTML, JavaScript, and WebGL.
 
 ## Overview
 
-This repository is a showcase page for a short interactive flower-scene demonstration. It is intended to accompany a recorded preview and provide a clear entry point for visitors coming from social media.
+This repository contains the source for an animated flower scene, along with a recorded showcase planned for social media.
 
 ## Scene highlights
 
-- A three-dimensional lily-flower composition.
+- Three-dimensional lily-flower composition.
 - Mouse movement changes the viewing angle.
 - Press **Space** to pause or resume the animation.
+- Procedural geometry and animated point-and-line effects.
 
 ## Technology
 
@@ -19,18 +20,20 @@ This repository is a showcase page for a short interactive flower-scene demonstr
 - JavaScript
 - WebGL
 
+## Run locally
+
+Open `lilies.html` directly in a modern browser such as Microsoft Edge or Google Chrome.
+
+For local development, you can also open the repository folder in Visual Studio Code and use the Live Server extension.
+
 ## Original project and attribution
 
-The scene/code that inspired this showcase is from **Lily** by **divyashrma18**:
+The original implementation was created by **divyashrma18**.
 
 - Original repository: https://github.com/divyashrma18/lily
 - Original source file: https://github.com/divyashrma18/lily/blob/main/lilies.html
 
-This repository is not the original project and does not claim authorship of its implementation. The original source files are not redistributed here because the upstream repository currently does not specify a license granting permission to republish them. Please refer to the original repository for the source.
-
-## Demo
-
-A recorded preview will be added here.
+The source file is included in this repository with permission from the original author.
 
 ## Maintainer
 
