@@ -28,3 +28,11 @@ For local development, you can also open the repository folder in Visual Studio 
 
 
 GitHub: [@kmdxl](https://github.com/kmdxl)
+
+## Additional scene: Syria Liberation
+
+A separate interactive scene built with WebGL: the Syrian flag is formed from a dense field of luminous particles and connecting lines, with animated cloth-like motion and a procedural fireworks layer.
+
+Open [syria-liberation.html](./syria-liberation.html) in a modern browser. Move the pointer to shift the viewing angle; press **Space** to pause or resume the scene animation.
+
+The original `lilies.html` scene remains unchanged.
