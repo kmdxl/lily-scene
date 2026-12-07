@@ -50,13 +50,13 @@ var vs=[
 "gl_Position=vec4(r.x*xs,r.y*ys,-r.z*.12,depth);",
 "gl_PointSize=uPS*(.82+.28*sin(uT*1.4+aS*35.0))*(6.25/depth);",
 "vC=aC;vSeed=aS;vAlpha=uK<.5?.19:(.68+.18*sin(uT*1.2+aS*28.0));}"
-].join("\\n");
+].join("\n");
 var fs=[
 "precision mediump float;uniform float uK;varying vec3 vC;varying float vAlpha;varying float vSeed;",
 "void main(){float a=vAlpha;if(uK>.5){vec2 uv=gl_PointCoord-.5;float d=length(uv);",
 "float core=1.0-smoothstep(.16,.42,d),halo=1.0-smoothstep(.12,.50,d);",
 "a*=max(core,halo*.48);if(a<.015)discard;}gl_FragColor=vec4(vC,a);}"
-].join("\\n");
+].join("\n");
 function shader(type,source){var s=gl.createShader(type);gl.shaderSource(s,source);gl.compileShader(s);if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(s));return s;}
 var program=gl.createProgram();gl.attachShader(program,shader(gl.VERTEX_SHADER,vs));gl.attachShader(program,shader(gl.FRAGMENT_SHADER,fs));gl.linkProgram(program);
 if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(program));
